@@ -1,0 +1,4 @@
+# Ayush Belur
+## My Personal Repository
+## About Me
+### I am currently an 8th grader in middle school. I enjoy math and coding, as well as puzzles in my free time. I hope Github will allow me to share my code and get feedback on it. 
